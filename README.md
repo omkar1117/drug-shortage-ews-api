@@ -93,16 +93,3 @@ git submodule update --init warnsync-service
 
 This works only if the recorded commit has been pushed to the WarnSync repo. The other three folders are pointers without a
 URL, so a fresh clone leaves them empty and you need to get them separately.
-
-## More documentation
-
-These links work in a local checkout where the nested folders are present.
-
-- API: [README](drug-shortage-ews-api/README.md), [architecture](drug-shortage-ews-api/docs/ARCHITECTURE.md),
-  [operations runbook](drug-shortage-ews-api/docs/ops/RUNBOOK.md), [connectors](drug-shortage-ews-api/docs/CONNECTORS.md),
-  [decisions](drug-shortage-ews-api/docs/DECISIONS.md)
-- UI: [README](drug-shortage-ews-ui/README.md)
-- WarnSync: [README](warnsync-service/README.md), [local setup](warnsync-service/LOCAL.md),
-  [operations](warnsync-service/docs/OPERATIONS.md)
-- RecallSync: [local setup](recallsync-service/LOCAL.md)
-- [Build status](STATUS.md)
