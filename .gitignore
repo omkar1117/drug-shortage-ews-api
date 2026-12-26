@@ -1,0 +1,11 @@
+.DS_Store
+.vscode/
+.env
+.env.*
+!.env.example
+drug-shortage-ews-api/.env
+drug-shortage-ews-api/.env.*
+recallsync-service/.env
+recallsync-service/.env.*
+warsync-service/.env
+warsync-service/.env.*

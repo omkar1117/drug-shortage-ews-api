@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "recallsync": {
+      "type": "http",
+      "url": "http://127.0.0.1:8094/mcp"
+    },
+    "warnsync": {
+      "type": "http",
+      "url": "http://127.0.0.1:8090/mcp/"
+    },
+    "ews-family": {
+      "type": "http",
+      "url": "http://127.0.0.1:8101/mcp"
+    },
+    "ews-facility": {
+      "type": "http",
+      "url": "http://127.0.0.1:8102/mcp"
+    },
+    "ews-evidence": {
+      "type": "http",
+      "url": "http://127.0.0.1:8103/mcp"
+    },
+    "ews-shortage": {
+      "type": "http",
+      "url": "http://127.0.0.1:8104/mcp"
+    },
+    "ews-risk": {
+      "type": "http",
+      "url": "http://127.0.0.1:8105/mcp"
+    },
+    "ews-ingest": {
+      "type": "http",
+      "url": "http://127.0.0.1:8106/mcp"
+    }
+  }
+}
