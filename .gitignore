@@ -5,7 +5,14 @@
 !.env.example
 drug-shortage-ews-api/.env
 drug-shortage-ews-api/.env.*
+drug-shortage-ews-api/.venv
+drug-shortage-ews-api/.claude
+
+drug-shortage-ews-ui/.package.json
+drug-shortage-ews-ui/node_modules
+
 recallsync-service/.env
 recallsync-service/.env.*
 warsync-service/.env
 warsync-service/.env.*
+

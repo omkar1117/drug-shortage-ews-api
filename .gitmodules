@@ -1,0 +1,4 @@
+[submodule "warnsync-service"]
+	path = warnsync-service
+	url = git@github.com:omkar1117/warnsync-service.git
+	branch = drug-shortage-ews
